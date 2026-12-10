@@ -55,12 +55,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 1 | 3 | 1 | 0 | 1 |
-| 90d | 2026-09-10 | 0 | 1 | 3 | 1 | 0 | 1 |
-| last180d | 2026-06-12 | 0 | 1 | 3 | 1 | 0 | 1 |
-| 360d | 2025-12-14 | 0 | 1 | 5 | 1 | 0 | 1 |
-| last720d | 2024-12-19 | 1 | 3 | 5 | 1 | 3 | 3 |
+| 30d | 2026-11-10 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 1 | 3 | 1 | 0 | 1 |
+| 90d | 2026-09-11 | 0 | 1 | 3 | 1 | 0 | 1 |
+| last180d | 2026-06-13 | 0 | 1 | 3 | 1 | 0 | 1 |
+| 360d | 2025-12-15 | 0 | 1 | 5 | 1 | 0 | 1 |
+| last720d | 2024-12-20 | 1 | 3 | 5 | 1 | 3 | 3 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for envsubst lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:49:06Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:30:24Z._
