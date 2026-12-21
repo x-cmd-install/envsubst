@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2530114,
       "digest": null,
-      "download_count": 4952,
+      "download_count": 4997,
       "created_at": "2025-02-26T19:44:50Z",
       "updated_at": "2025-02-26T19:44:50Z",
       "browser_download_url": "https://github.com/a8m/envsubst/releases/download/v1.4.3/envsubst-Darwin-arm64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 33,
       "digest": null,
-      "download_count": 22941,
+      "download_count": 22969,
       "created_at": "2025-02-26T19:44:51Z",
       "updated_at": "2025-02-26T19:44:51Z",
       "browser_download_url": "https://github.com/a8m/envsubst/releases/download/v1.4.3/envsubst-Darwin-arm64.md5"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2559616,
       "digest": null,
-      "download_count": 2150,
+      "download_count": 2168,
       "created_at": "2025-02-26T19:44:54Z",
       "updated_at": "2025-02-26T19:44:55Z",
       "browser_download_url": "https://github.com/a8m/envsubst/releases/download/v1.4.3/envsubst-Darwin-x86_64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 33,
       "digest": null,
-      "download_count": 20742,
+      "download_count": 20767,
       "created_at": "2025-02-26T19:44:55Z",
       "updated_at": "2025-02-26T19:44:56Z",
       "browser_download_url": "https://github.com/a8m/envsubst/releases/download/v1.4.3/envsubst-Darwin-x86_64.md5"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2549356,
       "digest": null,
-      "download_count": 75473,
+      "download_count": 75529,
       "created_at": "2025-02-26T19:44:53Z",
       "updated_at": "2025-02-26T19:44:53Z",
       "browser_download_url": "https://github.com/a8m/envsubst/releases/download/v1.4.3/envsubst-Linux-arm64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 33,
       "digest": null,
-      "download_count": 23460,
+      "download_count": 23486,
       "created_at": "2025-02-26T19:44:53Z",
       "updated_at": "2025-02-26T19:44:54Z",
       "browser_download_url": "https://github.com/a8m/envsubst/releases/download/v1.4.3/envsubst-Linux-arm64.md5"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2537379,
       "digest": null,
-      "download_count": 925027,
+      "download_count": 928144,
       "created_at": "2025-02-26T19:44:50Z",
       "updated_at": "2025-02-26T19:44:51Z",
       "browser_download_url": "https://github.com/a8m/envsubst/releases/download/v1.4.3/envsubst-Linux-x86_64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 33,
       "digest": null,
-      "download_count": 150659,
+      "download_count": 151582,
       "created_at": "2025-02-26T19:44:51Z",
       "updated_at": "2025-02-26T19:44:51Z",
       "browser_download_url": "https://github.com/a8m/envsubst/releases/download/v1.4.3/envsubst-Linux-x86_64.md5"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 2667520,
       "digest": null,
-      "download_count": 3027,
+      "download_count": 3058,
       "created_at": "2025-02-26T19:44:51Z",
       "updated_at": "2025-02-26T19:44:51Z",
       "browser_download_url": "https://github.com/a8m/envsubst/releases/download/v1.4.3/envsubst.exe"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 33,
       "digest": null,
-      "download_count": 20657,
+      "download_count": 20672,
       "created_at": "2025-02-26T19:44:51Z",
       "updated_at": "2025-02-26T19:44:51Z",
       "browser_download_url": "https://github.com/a8m/envsubst/releases/download/v1.4.3/envsubst.exe.md5"
