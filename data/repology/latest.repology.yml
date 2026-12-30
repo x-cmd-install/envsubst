@@ -78,6 +78,17 @@
     - nixpkgs@nicknovitski.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: envsubst
+  visiblename: envsubst
+  version: 1.4.3
+  origversion: null
+  status: newest
+  summary: Environment variables substitution for Go
+  maintainers:
+    - nixpkgs@nicknovitski.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: envsubst
   visiblename: envsubst
